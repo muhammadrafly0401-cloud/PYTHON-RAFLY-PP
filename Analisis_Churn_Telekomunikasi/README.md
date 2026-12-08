@@ -7,7 +7,7 @@ Tugas analisis data: dataset **Iranian Churn** dari [UCI Machine Learning Reposi
 | [analisis_churn.ipynb](analisis_churn.ipynb) | **Notebook lengkap**: kode per bagian + penjelasan + output + grafik (bisa dilihat langsung di GitHub) |
 | [analisis_churn.py](analisis_churn.py) | Versi script Python dari notebook |
 | [Laporan_IEEE_Analisis_Churn.docx](Laporan_IEEE_Analisis_Churn.docx) | Laporan format IEEE Conference |
-| [Slide_Presentasi_Analisis_Churn.pptx](Slide_Presentasi_Analisis_Churn.pptx) | Slide presentasi (10 slide) |
+| [Slide_Presentasi_Analisis_Churn.pptx](Slide_Presentasi_Analisis_Churn.pptx) | Slide presentasi (17 slide): alur pengerjaan 7 langkah dengan kode + output dari notebook, grafik, hasil model |
 | [data/Customer Churn.csv](data/) | Dataset asli dari UCI |
 | [figures/](figures/) | Grafik hasil analisis (PNG) |
 
