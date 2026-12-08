@@ -1,6 +1,11 @@
 # PYTHON-RAFLY-PP
 
-Latihan Python minggu pertama (W1).
+Latihan Python minggu pertama (W1) dan tugas analisis data.
+
+## Tugas Analisis Data — Churn Telekomunikasi
+Folder terpisah: **[Analisis_Churn_Telekomunikasi/](Analisis_Churn_Telekomunikasi/)** (notebook, script Python, laporan IEEE, slide).
+
+## W1 — Latihan Dasar Python
 
 | File | Isi |
 |---|---|
